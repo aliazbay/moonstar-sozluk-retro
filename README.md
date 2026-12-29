@@ -4,11 +4,34 @@
 
 1990'ların Windows 3.x programı MoonStar Türkçe Dil Kılavuzu'nun, görünüşü bozulmadan bugünün bilgisayarlarında çalışan sürümü. Ücretsizdir, tamamen çevrimdışı çalışır; reklam, hesap ve veri toplama yoktur.
 
+<p align="center">
+  <img src="ekran-goruntuleri/ana-pencere.png" width="700" alt="MoonStar'ın ana penceresi: altı düğme, altında bilgisayar resmi ve MoonStar logosu">
+</p>
+
 ## Müjdat Özalp anısına
 
 MoonStar'ı, aynı adlı firmanın kurucusu Müjdat Özalp geliştirdi. Türkçe yazım denetimi, 1992'de duyurulduğunda alanının öncüsüydü. Özalp, 21 Ekim 1997 günü bir trafik kazasında, genç yaşta hayatını kaybetti. Ardında, bir kuşağın her gün kullandığı bir program bıraktı. Emeğine saygıyla, kendisini rahmetle anıyoruz.
 
 Hikâyesinin tamamı: [MoonStar sözlük ve Müjdat Özalp anısına](https://mehmetkut.com/2018/06/moonstar-sozluk-mujdat-ozalp-anisina-tr/) (Mehmet Kut, 2018)
+
+## Ekran görüntüleri
+
+<table align="center">
+  <tr>
+    <td align="center" colspan="2"><img src="ekran-goruntuleri/turkce-denetim.png" width="640" alt="Türkçe Denetim editörü &quot;gidecegim&quot; sözcüğünü hatalı bulup &quot;gideceğim&quot; öneriyor"><br><b>Türkçe Denetim</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="ekran-goruntuleri/ingilizce-turkce.png" width="398" alt="İngilizce Türkçe sözlükte &quot;live&quot; sözcüğü ve karşılıkları"><br><b>İngilizce / Türkçe</b></td>
+    <td align="center"><img src="ekran-goruntuleri/turkce-ingilizce.png" width="398" alt="Türkçe İngilizce sözlükte &quot;yaz&quot; sözcüğü ve karşılıkları"><br><b>Türkçe / İngilizce</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="ekran-goruntuleri/es-anlamlilar.png" width="400" alt="&quot;kara&quot; sözcüğünün anlam grupları ve eş anlamlıları"><br><b>Türkçe Eş Anlamlılar</b></td>
+    <td align="center"><img src="ekran-goruntuleri/adam-asma.png" width="358" alt="Adam Asma oyununun ortası: denenen harfler, puan ve darağacı"><br><b>Adam Asma</b></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="ekran-goruntuleri/klavye.png" width="600" alt="Klavye penceresinde Türkçe Q klavyenin tuşları"><br><b>Klavye</b></td>
+  </tr>
+</table>
 
 ## Durum
 

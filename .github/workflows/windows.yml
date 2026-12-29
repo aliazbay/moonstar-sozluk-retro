@@ -1,0 +1,66 @@
+# Windows paketi Mac'te derlenemediği için burada üretilir. Paket, çalışmanın
+# sayfasındaki "MoonStar-Retro-Windows" dosyasıdır; "ekran-goruntuleri" programın
+# bu makinede denenirken çekilen resimleridir (araclar/windows_dene.ps1).
+name: Windows paketi
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: uygulama
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Flutter 3.50.3
+        run: |
+          git clone --depth 1 --branch 3.50.3 https://github.com/flutter/flutter.git "$env:RUNNER_TEMP\flutter"
+          "$env:RUNNER_TEMP\flutter\bin" >> $env:GITHUB_PATH
+
+      - run: flutter pub get --enforce-lockfile
+      - run: dart analyze
+      - run: flutter test
+      - run: flutter build windows --release --no-pub
+
+      - name: Paketle
+        working-directory: .
+        run: |
+          $paket = "paket\MoonStar Retro"
+          New-Item -ItemType Directory $paket | Out-Null
+          Copy-Item -Recurse uygulama\build\windows\x64\runner\Release\* $paket
+          Rename-Item "$paket\moonstar_retro.exe" "MoonStar Retro.exe"
+          # Visual C++ kitaplıkları her bilgisayarda kurulu değildir.
+          $vs = & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products * -property installationPath
+          $crt = Get-ChildItem -Directory "$vs\VC\Redist\MSVC\*\x64\Microsoft.VC*.CRT" | Select-Object -Last 1
+          foreach ($ad in "msvcp140.dll", "vcruntime140.dll", "vcruntime140_1.dll") {
+            Copy-Item "$crt\$ad" $paket -ErrorAction Stop
+          }
+          Get-ChildItem -Recurse $paket | Select-Object Length, FullName | Format-Table -AutoSize
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: MoonStar-Retro-Windows
+          path: paket
+          if-no-files-found: error
+
+      - name: Gerçek pencerelerle dene
+        working-directory: .
+        timeout-minutes: 10
+        run: ./araclar/windows_dene.ps1 -Program "paket\MoonStar Retro\MoonStar Retro.exe" -Cikti ekran
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ekran-goruntuleri
+          path: ekran
+          if-no-files-found: ignore

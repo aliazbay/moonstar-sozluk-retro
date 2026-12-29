@@ -1,0 +1,473 @@
+MENU
+  Dosya 
+    &Yeni Dosya 9100
+    Dosya &Açma 9101
+    Dosya &Kaydetme	Alt+F8 9103
+    Başka &İsimle Kaydet 9104
+    --- 
+    Dosya &Birleştirme 9102
+    --- 
+    &Editör Çıkışı 9108
+  Edit 
+    &İptal et	^Z 9200
+    --- 
+    &Kes	^X 9201
+    Kopyal&a	^C 9202
+    &Yapıştır	^V 9203
+    --- 
+    &Diske kaydet 9204
+    --- 
+    &Büyük harf	^Q 9207
+    Küçük &harf	^W 9208
+    --- 
+    &Tek paragraf yap 9205
+    &Paragraf sıralama 9206
+  Bul 
+    &Al ve bul  	Alt+F3 9300
+    &Bul	F3 9301
+    &Değiştir	F4 9302
+  Metin 
+    &Denetle	F5 9500
+    &Sözlük kontrol	Sft+F5 9501
+    --- 
+    Denetim &Opsiyonlar 9503
+    K&ullanıcı sözlük 9504
+    Ko&ntrol sözlük 9505
+    --- 
+    &Leb demeden (Türkçe)	F6 9506
+    Le&b demeden (İngilizce)	Sft+F6 9507
+    &Eş Anlamlı kelimeler	F7 202
+    --- 
+    &Türkçe -> İngilizce	F8 201
+    &İngilizce -> Türkçe	Sft+F8 204
+    --- 
+    &Metin İstatistik	F9 9508
+  Opsiyonlar 
+    &Karakter Listesi 9600
+    Klavye &Seçimi 203
+    &Genel tanımlar 9601
+  Yardım 
+    &İçerik 9700
+    --- 
+    &MoonStar 9701
+DLG 700 'D i k k a t'  164 64
+    PushBtn '' 503 (50, 38, 32, 20)
+    PushBtn '' 504 (100, 38, 32, 20)
+    Rect3d '' 65535 (5, 65531, 28, 45)
+    StBm '#0' 499 (7, 6, 24, 32)
+    TXT 'Kullanıcı sözlükte değişiklik yapıldı !' 65535 (38, 12, 126, 10)
+    TXT 'Kayıt edilecek mi ?' 65535 (38, 22, 126, 10)
+DLG 701 'Sessiz Yumuşaması'  164 64
+    PushBtn '' 503 (40, 38, 32, 20)
+    PushBtn '' 504 (80, 38, 32, 20)
+    PushBtn '' 2 (120, 38, 32, 20)
+    Rect3d '' 65535 (5, 65531, 28, 45)
+    StBm '#0' 499 (7, 6, 24, 32)
+    TXT '' 527 (38, 12, 126, 10)
+    TXT 'şeklinde yumuşar mı ?' 65535 (38, 22, 126, 10)
+DLG 702 'D i k k a t'  140 64
+    PushBtn '' 501 (54, 38, 32, 20)
+    Rect3d '' 65535 (5, 65531, 28, 45)
+    StBm '' 498 (7, 6, 24, 32)
+    TXT '' 527 (38, 10, 126, 10)
+    TXT 'bulunamadı.' 65535 (38, 22, 126, 10)
+DLG 703 'D i k k a t'  140 64
+    PushBtn '' 503 (54, 38, 32, 20)
+    PushBtn '' 504 (94, 38, 32, 20)
+    Rect3d '' 65535 (5, 65531, 28, 45)
+    StBm '' 498 (7, 6, 24, 32)
+    TXT '' 527 (38, 10, 126, 10)
+    TXT 'üzerine yazılacak' 65535 (38, 22, 126, 10)
+DLG 704 'D i k k a t'  164 64
+    PushBtn '' 503 (44, 38, 32, 20)
+    PushBtn '' 504 (84, 38, 32, 20)
+    PushBtn '' 2 (124, 38, 32, 20)
+    Rect3d '' 65535 (5, 65531, 28, 45)
+    StBm '#0' 499 (7, 6, 24, 32)
+    TXT '' 527 (48, 10, 126, 10)
+    TXT 'Kayıt edilecek mi ?' 65535 (48, 22, 126, 10)
+DLG 705 'D i k k a t'  140 64
+    PushBtn '' 501 (54, 38, 32, 20)
+    Rect3d '' 65535 (5, 65531, 28, 45)
+    StBm '' 498 (7, 6, 24, 32)
+    TXT '' 527 (45, 20, 126, 10)
+DLG 2200 'İngilizce Türkçe Sözlük'  199 173
+    EDIT '' 1250 (10, 16, 131, 12)
+    Rect3d 'Sözcük' 101 (6, 4, 140, 24)
+    Rect3d 'İngilizce Sözcükler' 103 (6, 33, 88, 105)
+    Rect3d 'Türkçe Karşılıklar' 104 (105, 33, 88, 105)
+    Rect3d 'Türkçe Karşılık' 105 (6, 141, 187, 24)
+    PushBtn '' 501 (160, 8, 32, 20)
+    LIST '' 1251 (10, 46, 80, 92)
+    LIST '' 1252 (109, 46, 80, 92)
+    TXT '' 1253 (10, 153, 172, 8)
+DLG 2201 'Türkçe İngilizce Sözlük'  199 173
+    EDIT '' 1250 (10, 16, 131, 12)
+    Rect3d 'Sözcük' 101 (6, 4, 140, 24)
+    Rect3d 'Türkçe Sözcükler' 103 (6, 33, 88, 105)
+    Rect3d 'İngilizce Karşılıklar' 104 (105, 33, 88, 105)
+    Rect3d 'İngilizce Karşılık' 105 (6, 141, 187, 24)
+    PushBtn '' 501 (160, 8, 32, 20)
+    LIST '' 1251 (10, 46, 80, 92)
+    LIST '' 1252 (109, 46, 80, 92)
+    TXT '' 1253 (10, 153, 172, 8)
+DLG 2202 'Türkçe Eş Anlamlı Sözcükler'  200 160
+    EDIT '' 1250 (10, 16, 68, 10)
+    Rect3d 'Sözcük' 65535 (6, 4, 90, 24)
+    Rect3d 'Kök Sözcük' 65535 (6, 34, 90, 24)
+    TXT '' 1253 (10, 46, 68, 10)
+    Rect3d 'Anlam Grupları' 65535 (6, 62, 90, 64)
+    LIST '' 1251 (10, 75, 82, 52)
+    Rect3d 'Eş Anlamları' 65535 (104, 4, 90, 152)
+    LIST '' 1252 (108, 17, 82, 139)
+    PushBtn '' 501 (15, 132, 32, 20)
+    PushBtn '' 516 (55, 132, 32, 20)
+DLG 2203 'Kelime Oyunu'  179 217
+    StBm '#0' 7400 (50, 12, 120, 40)
+    StBm '#0' 7401 (120, 100, 50, 50)
+    StBm '#0' 1830 (50, 71, 26, 38)
+    Rect3d '' 65535 (48, 1, 124, 53)
+    Rect3d '' 65535 (10, 1, 29, 206)
+    Rect3d '' 65535 (48, 60, 29, 51)
+    Rect3d '' 65535 (48, 151, 122, 29)
+    Rect3d 'Puan' 65535 (120, 59, 50, 32)
+    TXT '' 1254 (132, 75, 25, 13)
+    TXT '' 1253 (54, 166, 110, 13)
+    PushBtn 'A' 800 (11, 11, 13, 13)
+    PushBtn 'B' 801 (11, 24, 13, 13)
+    PushBtn 'C' 802 (11, 37, 13, 13)
+    PushBtn 'Ç' 803 (11, 50, 13, 13)
+    PushBtn 'D' 804 (11, 63, 13, 13)
+    PushBtn 'E' 805 (11, 76, 13, 13)
+    PushBtn 'F' 806 (11, 89, 13, 13)
+    PushBtn 'G' 807 (11, 102, 13, 13)
+    PushBtn 'Ğ' 808 (11, 115, 13, 13)
+    PushBtn 'H' 809 (11, 128, 13, 13)
+    PushBtn 'I' 810 (11, 141, 13, 13)
+    PushBtn 'İ' 811 (11, 154, 13, 13)
+    PushBtn 'J' 812 (11, 167, 13, 13)
+    PushBtn 'K' 813 (11, 180, 13, 13)
+    PushBtn 'L' 814 (11, 193, 13, 13)
+    PushBtn 'M' 815 (24, 11, 13, 13)
+    PushBtn 'N' 816 (24, 24, 13, 13)
+    PushBtn 'O' 817 (24, 37, 13, 13)
+    PushBtn 'Ö' 818 (24, 50, 13, 13)
+    PushBtn 'P' 819 (24, 63, 13, 13)
+    PushBtn 'R' 820 (24, 76, 13, 13)
+    PushBtn 'S' 821 (24, 89, 13, 13)
+    PushBtn 'Ş' 822 (24, 102, 13, 13)
+    PushBtn 'T' 823 (24, 115, 13, 13)
+    PushBtn 'U' 824 (24, 128, 13, 13)
+    PushBtn 'Ü' 825 (24, 141, 13, 13)
+    PushBtn 'V' 826 (24, 154, 13, 13)
+    PushBtn 'Y' 827 (24, 167, 13, 13)
+    PushBtn 'Z' 828 (24, 180, 13, 13)
+    PushBtn '?' 829 (24, 193, 13, 13)
+    PushBtn '' 511 (55, 187, 32, 20)
+    PushBtn '' 505 (95, 187, 32, 20)
+    PushBtn '' 2 (135, 187, 32, 20)
+DLG 2204 'Klavye Seçimi'  132 130
+    Rect3d '1.Klavye' 65535 (6, 4, 78, 41)
+    Rect3d '2.Klavye' 65535 (6, 47, 78, 41)
+    Rect3d 'Dikkat' 65535 (6, 90, 120, 34)
+    LIST '' 1251 (10, 17, 70, 30)
+    LIST '' 1252 (10, 60, 70, 30)
+    PushBtn '' 506 (94, 12, 32, 20)
+    PushBtn '' 501 (94, 42, 32, 20)
+    PushBtn '' 2 (94, 72, 32, 20)
+    TXT 'Klavyeler arasında geçiş' 65535 (25, 102, 90, 10)
+    TXT 'CTRL+F1 tuşu ile yapılır' 65535 (25, 112, 90, 10)
+DLG 2205 ''  300 125
+    KbdButton '' 1620 (10, 10, 20, 20)
+    KbdButton '' 1621 (30, 10, 20, 20)
+    KbdButton '' 1622 (50, 10, 20, 20)
+    KbdButton '' 1623 (70, 10, 20, 20)
+    KbdButton '' 1624 (90, 10, 20, 20)
+    KbdButton '' 1625 (110, 10, 20, 20)
+    KbdButton '' 1626 (130, 10, 20, 20)
+    KbdButton '' 1627 (150, 10, 20, 20)
+    KbdButton '' 1628 (170, 10, 20, 20)
+    KbdButton '' 1629 (190, 10, 20, 20)
+    KbdButton '' 1630 (210, 10, 20, 20)
+    KbdButton '' 1631 (230, 10, 20, 20)
+    KbdButton '' 1632 (250, 10, 20, 20)
+    KbdButton '' 1633 (40, 30, 20, 20)
+    KbdButton '' 1634 (60, 30, 20, 20)
+    KbdButton '' 1635 (80, 30, 20, 20)
+    KbdButton '' 1636 (100, 30, 20, 20)
+    KbdButton '' 1637 (120, 30, 20, 20)
+    KbdButton '' 1638 (140, 30, 20, 20)
+    KbdButton '' 1639 (160, 30, 20, 20)
+    KbdButton '' 1640 (180, 30, 20, 20)
+    KbdButton '' 1641 (200, 30, 20, 20)
+    KbdButton '' 1642 (220, 30, 20, 20)
+    KbdButton '' 1643 (240, 30, 20, 20)
+    KbdButton '' 1644 (260, 30, 20, 20)
+    KbdButton '' 1645 (50, 50, 20, 20)
+    KbdButton '' 1646 (70, 50, 20, 20)
+    KbdButton '' 1647 (90, 50, 20, 20)
+    KbdButton '' 1648 (110, 50, 20, 20)
+    KbdButton '' 1649 (130, 50, 20, 20)
+    KbdButton '' 1650 (150, 50, 20, 20)
+    KbdButton '' 1651 (170, 50, 20, 20)
+    KbdButton '' 1652 (190, 50, 20, 20)
+    KbdButton '' 1653 (210, 50, 20, 20)
+    KbdButton '' 1654 (230, 50, 20, 20)
+    KbdButton '' 1655 (250, 50, 20, 20)
+    KbdButton '' 1656 (270, 50, 20, 20)
+    KbdButton '' 1657 (40, 70, 20, 20)
+    KbdButton '' 1658 (60, 70, 20, 20)
+    KbdButton '' 1659 (80, 70, 20, 20)
+    KbdButton '' 1660 (100, 70, 20, 20)
+    KbdButton '' 1661 (120, 70, 20, 20)
+    KbdButton '' 1662 (140, 70, 20, 20)
+    KbdButton '' 1663 (160, 70, 20, 20)
+    KbdButton '' 1664 (180, 70, 20, 20)
+    KbdButton '' 1665 (200, 70, 20, 20)
+    KbdButton '' 1666 (220, 70, 20, 20)
+    KbdButton '' 1667 (240, 70, 20, 20)
+    PushBtn '' 501 (212, 97, 32, 20)
+    CbxBtn 'CapsLock' 1669 (40, 100, 43, 12)
+    CbxBtn 'Shift' 1668 (89, 100, 27, 12)
+    CbxBtn 'Alt' 1670 (122, 100, 43, 12)
+DLG 2206 'Karakter Listesi'  170 178
+    InputNone '' 1702 (65531, 65531, 4, 4)
+    Rect3d '' 65535 (2, 65529, 166, 154)
+    PushBtn '' 501 (120, 152, 32, 20)
+    TXT 'ASCII' 65535 (20, 154, 50, 8)
+    TXT 'HEX' 65535 (20, 164, 50, 8)
+    TXT '=' 65535 (40, 154, 50, 8)
+    TXT '=' 65535 (40, 164, 50, 8)
+    TXT '' 1700 (44, 154, 16, 8)
+    TXT '' 1701 (44, 164, 16, 8)
+DLG 2207 'Türkçe Leb Demeden ...'  131 162
+    Rect3d 'Sözcük' 101 (6, 4, 120, 24)
+    EDIT '' 1250 (10, 16, 110, 10)
+    Rect3d 'Türkçe Sözcükler' 103 (6, 34, 120, 97)
+    LIST '' 1251 (10, 47, 112, 85)
+    PushBtn '' 501 (30, 136, 32, 20)
+    PushBtn '' 516 (70, 136, 32, 20)
+DLG 2208 'İngilizce Leb Demeden ...'  131 162
+    Rect3d 'Sözcük' 101 (6, 4, 120, 24)
+    EDIT '' 1250 (10, 16, 110, 10)
+    Rect3d 'İngilizce Sözcükler' 103 (6, 34, 120, 97)
+    LIST '' 1251 (10, 47, 112, 85)
+    PushBtn '' 501 (30, 136, 32, 20)
+    PushBtn '' 516 (70, 136, 32, 20)
+DLG 2209 ''  195 141
+    EDIT '' 600 (7, 33, 181, 12)
+    Rect3d '' 65535 (6, 40, 183, 73)
+    LIST '' 601 (10, 53, 175, 59)
+    PushBtn '' 507 (7, 117, 32, 20)
+    PushBtn '' 508 (44, 117, 32, 20)
+    PushBtn '' 509 (83, 117, 32, 20)
+    PushBtn '' 510 (120, 117, 32, 20)
+    PushBtn '' 501 (158, 117, 32, 20)
+    Rect3d 'Sözlük İsmi' 107 (7, 4, 86, 24)
+    TXT '' 602 (14, 16, 70, 8)
+    Rect3d 'Toplam' 108 (99, 4, 52, 24)
+    Rect3d 'Tip' 109 (156, 4, 32, 24)
+    TXT '' 603 (106, 16, 40, 8)
+    TXT '' 604 (163, 16, 24, 8)
+DLG 2210 'Kullanıcı Sözlük Değiştirme'  120 87
+    LIST '' 606 (6, 24, 68, 55)
+    PushBtn '' 501 (81, 28, 32, 20)
+    PushBtn '' 2 (81, 58, 32, 20)
+    EDIT '' 605 (6, 5, 68, 12)
+DLG 2211 'Yeni Kelime Ekleme'  166 128
+    EDIT '' 630 (8, 10, 152, 12)
+    Rect3d 'Sözcük Tipleri' 102 (8, 32, 108, 90)
+    PushBtn '' 501 (126, 67, 32, 20)
+    PushBtn '' 2 (126, 93, 32, 20)
+    RadioBtn '{K1} Cins İsim' 631 (14, 47, 90, 12)
+    RadioBtn '{K2} Özel İsim (canlı) ' 632 (14, 59, 90, 12)
+    RadioBtn '{K3} Özel İsim (cansız)' 633 (14, 71, 90, 12)
+    RadioBtn '{K4} Fiil' 634 (14, 83, 57, 12)
+    RadioBtn '{K5} Kısaltma' 635 (14, 95, 90, 12)
+    RadioBtn '{K6} Kısaltma (.)' 636 (14, 107, 90, 12)
+DLG 2212 'Türkçe Ses Uyumu'  138 142
+    Rect3d '' 65535 (7, 65532, 125, 112)
+    LIST '' 1251 (11, 9, 117, 102)
+    PushBtn '' 501 (31, 115, 32, 20)
+    PushBtn '' 2 (75, 115, 32, 20)
+DLG 2213 'Oyun Kelimeleri'  120 86
+    Rect3d '' 65535 (10, 65535, 102, 57)
+    RadioBtn 'Ana Sözlükten' 800 (20, 19, 84, 12)
+    RadioBtn 'Kullanıcı Sözlükten' 801 (20, 33, 84, 12)
+    PushBtn '' 501 (46, 62, 32, 20)
+DLG 2214 ''  310 145
+    EditWnd '' 99 (0, 0, 310, 140)
+DLG 2215 'Metin İstatistik'  124 112
+    TXT 'Toplam Sayfa' 65535 (12, 13, 55, 8)
+    TXT 'Toplam Paragraf' 65535 (12, 23, 55, 8)
+    TXT 'Toplam Satır' 65535 (12, 33, 55, 8)
+    TXT 'Toplam Kelime' 65535 (12, 43, 55, 8)
+    TXT 'Toplam Harf' 65535 (12, 53, 56, 8)
+    TXT 'Dosya Boyu' 65535 (12, 63, 55, 8)
+    TXT '' 1620 (66, 13, 48, 8)
+    TXT '' 1621 (66, 23, 48, 8)
+    TXT '' 1622 (66, 33, 48, 8)
+    TXT '' 1623 (66, 43, 48, 8)
+    TXT '' 1624 (66, 53, 48, 8)
+    TXT '' 1625 (66, 63, 48, 8)
+    Rect3d '' 65535 (6, 0, 68, 76)
+    Rect3d '' 65535 (80, 0, 38, 76)
+    PushBtn '' 501 (46, 84, 32, 20)
+DLG 2216 'Denetim Opsiyonlar'  143 172
+    Rect3d '' 65535 (6, 65533, 131, 102)
+    CbxBtn 'Paragraf başı kontrol' 1799 (16, 10, 97, 12)
+    CbxBtn 'Bileşik isim denetimi' 1800 (16, 25, 97, 12)
+    CbxBtn 'Özel isim yumuşama denetimi' 1801 (16, 40, 115, 12)
+    CbxBtn 'Cins isim apostrof denetimi' 1802 (16, 55, 115, 12)
+    CbxBtn 'Öneri getirme' 1803 (16, 70, 115, 12)
+    CbxBtn 'Yazarken denetim' 1804 (16, 85, 115, 12)
+    Rect3d 'Şapka denetimi' 65535 (6, 104, 58, 62)
+    RadioBtn 'Yok' 1810 (16, 120, 28, 12)
+    RadioBtn 'Var' 1811 (16, 134, 28, 12)
+    RadioBtn 'Tam' 1812 (16, 148, 28, 12)
+    Rect3d 'En az harf' 65535 (82, 104, 44, 27)
+    COMBO '' 1253 (86, 116, 36, 50)
+    PushBtn '' 501 (68, 146, 32, 20)
+    PushBtn '' 2 (105, 146, 32, 20)
+DLG 2217 'Hatalı veya Bilinmeyen Sözcük'  184 138
+    Rect3d '' 65535 (7, 65533, 171, 25)
+    TXT '' 527 (12, 11, 163, 8)
+    Rect3d 'Öneriler' 65535 (7, 25, 171, 82)
+    LIST '' 525 (11, 39, 163, 64)
+    PushBtn '' 511 (16, 112, 32, 20)
+    PushBtn '' 516 (56, 112, 32, 20)
+    PushBtn '' 513 (96, 112, 32, 20)
+    PushBtn '' 512 (136, 112, 32, 20)
+DLG 2218 'Noktalama Hatası'  142 71
+    Rect3d '' 65535 (5, 65533, 133, 22)
+    Rect3d '' 65535 (5, 18, 133, 22)
+    PushBtn '' 516 (15, 46, 32, 20)
+    PushBtn '' 513 (55, 46, 32, 20)
+    PushBtn '' 512 (95, 46, 32, 20)
+    TXT '' 527 (10, 9, 122, 8)
+    TXT '' 528 (10, 30, 122, 8)
+DLG 2219 'Genel Tanımlar'  124 94
+    Rect3d '' 65535 (8, 65534, 108, 60)
+    CbxBtn 'Paragraf işareti' 1800 (21, 13, 80, 12)
+    CbxBtn 'Heceleme' 1801 (21, 28, 80, 12)
+    CbxBtn 'Sağdan düzenleme' 1802 (21, 43, 80, 12)
+    PushBtn '' 514 (8, 67, 32, 20)
+    PushBtn '' 501 (46, 67, 32, 20)
+    PushBtn '' 2 (84, 67, 32, 20)
+DLG 2220 'MoonStar Hakkında'  174 208
+    Rect3d '' 65535 (15, 6, 24, 36)
+    TXT 'MSWIcon' 65535 (18, 20, 18, 20)
+    StBm '#0' 7401 (6, 54, 40, 40)
+    TXT '' 3000 (50, 8, 116, 12)
+    TXT '' 3001 (50, 18, 116, 9)
+    TXT 'Tel' 65535 (50, 28, 14, 9)
+    TXT '' 3002 (65, 28, 101, 8)
+    TXT 'Fax' 65535 (50, 38, 15, 10)
+    TXT '' 3003 (65, 38, 99, 8)
+    TXT '' 3004 (69, 106, 39, 12)
+    TXT '' 3005 (8, 116, 160, 35)
+    TXT '' 3006 (8, 152, 156, 23)
+    TXT '' 3007 (51, 54, 116, 9)
+    TXT 'Tel' 65535 (51, 66, 14, 9)
+    TXT '' 3008 (66, 66, 101, 8)
+    TXT 'Fax' 65535 (51, 76, 15, 10)
+    TXT '' 3009 (66, 76, 99, 8)
+    TXT '  ' 65535 (51, 86, 15, 10)
+    TXT '' 3010 (66, 86, 99, 8)
+    Rect3d '' 65535 (4, 90, 166, 83)
+    PushBtn '' 501 (71, 178, 32, 20)
+DLG 2221 ''  180 162
+    Rect3d 'Dosya ismi' 65535 (4, 2, 170, 26)
+    COMBO '' 1250 (8, 14, 162, 12)
+    Rect3d 'Dizin' 65535 (4, 30, 170, 22)
+    TXT '' 1253 (6, 42, 166, 9)
+    Rect3d 'Dosyalar' 65535 (4, 55, 82, 72)
+    LIST '' 1251 (8, 68, 74, 59)
+    Rect3d 'Dizin ve sürücüler' 65535 (92, 55, 82, 72)
+    LIST '' 1252 (96, 68, 74, 59)
+    Rect3d 'Dosya tipleri' 65535 (4, 130, 92, 27)
+    COMBO '' 1254 (8, 142, 84, 104)
+    PushBtn '' 501 (104, 136, 32, 20)
+    PushBtn '' 2 (142, 136, 32, 20)
+DLG 2222 'Dosya İsmi'  180 162
+    Rect3d 'Dosya ismi' 65535 (4, 2, 170, 26)
+    COMBO '' 1250 (8, 14, 162, 12)
+    Rect3d 'Dizin' 65535 (4, 30, 170, 22)
+    TXT '' 1253 (6, 42, 166, 9)
+    Rect3d 'Dosyalar' 65535 (4, 55, 82, 72)
+    LIST '' 1251 (8, 68, 74, 59)
+    Rect3d 'Dizin ve sürücüler' 65535 (92, 55, 82, 72)
+    LIST '' 1252 (96, 68, 74, 59)
+    PushBtn '' 501 (40, 136, 32, 20)
+    PushBtn '' 2 (108, 136, 32, 20)
+DLG 2224 'Paragraf Sıralama'  110 76
+    TXT '&Sıralama Alanı' 65535 (8, 10, 60, 9)
+    COMBO '&S' 1253 (66, 8, 36, 66)
+    TXT 'Sıralama &Ayıraç' 65535 (8, 30, 60, 9)
+    COMBO '&A' 1254 (66, 28, 36, 50)
+    PushBtn '' 501 (19, 50, 32, 20)
+    PushBtn '' 2 (59, 50, 32, 20)
+DLG 2225 ''  164 30
+    PushBtn '' 204 (2, 2, 52, 25)
+    PushBtn '' 201 (56, 2, 52, 25)
+    PushBtn '' 202 (110, 2, 52, 25)
+DLG 1 'Bul'  184 70
+    Rect3d 'Bulunacak' 65535 (4, 2, 136, 26)
+    EDIT '' 1255 (8, 14, 128, 12)
+    Rect3d 'Bulma tipleri' 65535 (4, 29, 136, 37)
+    RadioBtn 'Tek kelime bul' 631 (8, 41, 90, 12)
+    RadioBtn 'Büyük ve küçük bul' 632 (8, 53, 90, 12)
+    Rect3d '' 65535 (144, 65516, 1, 90)
+    PushBtn '' 515 (148, 10, 32, 20)
+    PushBtn '' 2 (148, 40, 32, 20)
+DLG 2 'F o n t'  218 128
+    TXT '&Font ismi:' 1088 (6, 3, 40, 9)
+    COMBO '' 1136 (6, 13, 94, 54)
+    TXT 'Font &Biçimi:' 1089 (108, 3, 44, 9)
+    COMBO '' 1137 (108, 13, 64, 54)
+    TXT '&Punto:' 1090 (179, 3, 30, 9)
+    COMBO '' 1138 (179, 13, 32, 54)
+    BTN '&Tamam' 1 (179, 76, 32, 20)
+    BTN '&İptal' 2 (179, 102, 32, 20)
+    BTN 'Örnek' 1073 (6, 72, 160, 49)
+    TXT 'MoonStar' 1092 (12, 81, 149, 37)
+DLG 3 'Bul ve Değiştir'  184 110
+    Rect3d 'Bulunacak' 65535 (4, 2, 136, 26)
+    EDIT '' 1255 (8, 14, 128, 12)
+    Rect3d 'Yerine konacak' 65535 (4, 29, 136, 26)
+    EDIT '' 1256 (8, 41, 128, 12)
+    Rect3d 'Bulma ve değiştirme tipleri' 65535 (4, 56, 136, 49)
+    RadioBtn 'Tek kelime bul' 631 (8, 68, 90, 12)
+    RadioBtn 'Büyük ve küçük bul' 632 (8, 80, 90, 12)
+    RadioBtn 'Bulduğun gibi değiştir' 633 (8, 92, 90, 12)
+    Rect3d '' 65535 (144, 65516, 1, 126)
+    PushBtn '' 515 (148, 8, 32, 20)
+    PushBtn '' 516 (148, 33, 32, 20)
+    PushBtn '' 517 (148, 58, 32, 20)
+    PushBtn '' 2 (148, 83, 32, 20)
+STR 1260 MoonStar TE (*.*)
+STR 1261 MoonStar TKİ (*.*)
+STR 1262 MoonStar GD1 (*.pub)
+STR 1263 MoonStar GD2 (*.chp)
+STR 1264 WordStr (*.*)
+STR 1265 WIN Write (*.txt)
+STR 1266 WIN Write (*.wri)
+STR 1267 WIN Word (*.doc)
+STR 1268 DOS Word (*.doc)
+STR 1269 DOS Ascii (*.*)
+STR 1270 MAC Ascii (*.*)
+STR 1280 *.*
+STR 1281 *.*
+STR 1282 *.pub
+STR 1283 *.chp
+STR 1284 *.*
+STR 1285 *.txt
+STR 1286 *.wri
+STR 1287 *.doc
+STR 1288 *.doc
+STR 1289 *.*
+STR 1290 *.*
+STR 1300 Yetersiz bellek ...
+STR 1301 Dosya çok büyük ...
+STR 1302 Disk dolu ...
+STR 1303 Dosya yalnız okumak için

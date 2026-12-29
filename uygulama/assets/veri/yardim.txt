@@ -1,0 +1,390 @@
+=== Yardım İndeks
+
+MoonStar Türkçe Dil Kılavuzu
+
+	Program Kullanım Amacı
+
+Ana İşlemler
+
+	Türkçe Denetim Editörü
+
+	Klavye Seçimi
+
+	Türkçe İngilizce Sözlük
+
+	İngilizce Türkçe Sözlük
+
+	Türkçe Eş Anlamlı Kelimeler Sözlüğü
+
+	Kelime Oyunu (Adam Asma)
+
+=== Program Kullanım Amacı
+Program Kullanım Amacı
+
+MoonStar Türkçe Dil Kılavuzu Programının üç temel amacı vardır. Bunlar :
+
+1) Diğer windows programlarını kullanırken, programın Türkçe-İngilizce, İngilizce-Türkçe ve Türkçe Eş Anlamlı Kelimeler sözlüklerini kullanmaktır.
+
+2) Windows altında çalışan kelime işlem programlarına hızlı bir şekilde Türkçe Metin Girişi yapmaktır. (Örneğin: Türkçe F-Klavye kullanmak)
+
+3) En önemlisi ise, yazılmış metinleri Türkçe Yazım Denetiminden geçirmektir.
+
+Programın sadece sözlüklerini kullanmak istiyorsanız, Ana ekrana ait sistem menüsünden Sadece sözlükler menüsünü seçiniz.
+
+=== Türkçe Denetim Editörü
+Türkçe Denetim Editörü
+
+Türkçe denetim editörü adı üzerinde olduğu gibi Türkçe metin girişi yapabileceğiniz bir editördür. İşleme girdiğinizde başka bir program tarafından panoya kopyalanmış bir metin var ise, bu metin karşınıza gelir. Panoya kopyalanmış bir metin olmaması durumunda, editör ekranı karşınıza boş olarak gelecektir. Bu durumda direkt bilgi girişi yapabilir veya dosya menüsü yardımı ile herhangi bir dosyayı editör ekranına yükleyebilirsiniz.
+
+Editörde bulunan metin üzerinde değişik yapabilir, Türkçe yazım denetimden geçirebilirsiniz. İşlem çıkışında editörde bulunan metin panoya otomatik olarak kopyalanacaktır. Dolayısı ile bu metni başka bir programda kullanabilirsiniz.
+
+Türkçe Denetim Editörü menüleri şunlardır:
+
+	Dosya
+
+	Edit
+
+	Bul
+
+	Metin
+
+	Opsiyonlar
+
+	Yardım
+
+=== Klavye Seçimi
+Klavye Seçimi
+
+Programın en önemli özelliklerinden biri, bilgi girişi işleminin hızlı yapılabilmesi amacıyla klavye düzeninin kullanıcı tarafından değiştirilebilmesidir. Klavye düzeni değiştirilebildiği gibi, ALT tuşu ile beraber basılacak tuşlar altına da atama yapılabilir.
+
+Program aynı anda iki değişik klavye kullanabilir. Klavyeler arasında geçiş CTRL+F1 tuşları yardımı ile olur.
+
+=== Türkçe İngilizce Sözlük
+Türkçe İngilizce Sözlük
+
+İşleme girdiğinizde karşınıza Türkçe-İngilizce sözlükpenceresi gelecektir. İşleme editör içinden girdiyseniz imlecin üzerinde bulunduğu sözcük pencerenin "Sözcük"bölümüne otomatik olarak kopyalanır.
+
+Pencerenin "Sözcük"bölümüne Türkçe sözcük yazıldığında, pencerenin "Türkçe Sözcükler"yazan bölümünde Türkçe sözcükler, pencerenin "İngilizce Karşılıklar"yazan bölümünde İngilizce sözcükler listelenir.
+
+Pencerenin "İngilizce Karşılık" yazan bölümünde ise, Türkçe sözcüğe ait ilk İngilizce karşılık görülür.
+
+İşlemden "Tamam" butonuna veya "ESC" tuşuna basarak çıkabilirsiniz.
+
+=== İngilizce Türkçe Sözlük
+İngilizce Türkçe Sözlük
+
+İşleme girdiğinizde karşınıza İngilizce-Türkçe sözlükpenceresi gelecektir. İşleme editör içinden girdiyseniz imlecin üzerinde bulunduğu sözcük pencerenin "Sözcük"bölümüne otomatik olarak kopyalanır.
+
+Pencerenin "Sözcük"bölümüne İngilizce sözcük yazıldığında, pencerenin "İngilizce Sözcükler"yazan bölümünde İngilizce sözcükler, pencerenin "Türkçe Karşılıklar"yazan bölümünde Türkçe sözcükler listelenir.
+
+Pencerenin "Türkçe Karşılık" yazan bölümünde ise, İngilizce sözcüğe ait ilk Türkçe karşılık görülür.
+
+İşlemden "Tamam" butonuna veya "ESC" tuşuna basarak çıkabilirsiniz.
+
+=== Türkçe Eş Anlamlı Kelimeler
+Türkçe Eş Anlamlı Kelimeler Sözlüğü
+
+İşleme girdiğinizde karşınıza Türkçe Eş Anlamlı Sözcükler penceresi gelecektir. İşleme editör içinden girdiyseniz imlecin üzerinde bulunduğu sözcük pencerenin "Sözcük" bölümüne otomatik olarak kopyalanır.
+
+Pencerenin "Sözcük"bölümüne Türkçe sözcük yazıldığında, pencerenin "Kök Sözcük"yazan bölümünde, eş anlamlısı aranan kelimenin kök sözcüğü, pencerenin "Anlam Grupları" yazan bölümünde, eş anlamlısı aranan kelimeye ait anlam grupları, pencerenin "Eş Anlamları" yazan bölümünde ise ilk anlam grubuna ait eş anlamlı sözcükler listelenir.
+
+İşlemden "Tamam" butonuna veya "ESC" tuşuna basarak çıkabilirsiniz.
+
+İşleme editör içinden girildi ise, "Değiştir" butonu imlecin üzerinde bulunduğu kelimeyi seçilen eş anlamlı sözcük ile değiştirecektir.
+
+=== Kelime Oyunu
+Kelime Oyunu (Adam Asma)
+
+Kelime oyununda amaç programın sorduğu Türkçe sözcüğü bularak adamı asılmaktan kurtarmaktır.
+
+Oyun "Başla" butonuna basılarak başlatılır. Seçilen harf sözcük içinde bulunur ise sözcük içine yerleştirilecek, aksi durumda ise puanınız yarıya düşecektir. Puanınız bittiğinde oyunu kaybetmiş olursunuz ve adam asılır. Puanınız bitmeden sözcüğü tamamlar iseniz, oyunu o andaki puan ile kazanmış olursunuz ve adam asılmaktan kurtulur.
+
+Oyun sözcüklerinin hangi sözlükten alınacağı "Sözlük" butonuna basılarak ekrana gelen pencereden seçilir.
+
+Oyundan "İptal" butonuna basarak çıkabilirsiniz.
+
+=== Dosya Menüsü
+Dosya Menüsü
+
+Dosya menüsü yardımı ile aşağıdaki işlemler yapılır.
+
+	Yeni Dosya
+
+	Dosya Açma
+
+	Dosya Kaydetme
+
+	Başka İsimle Kaydet
+
+	Dosya Birleştirme
+
+	Editör Çıkışı
+
+=== Yeni Dosya
+Yeni Dosya
+
+Bu işlem yardımı ile isimsiz ve boş bir dosya ekrana gelir.
+
+=== Dosya Açma
+Dosya Açma
+
+Bu işlem yardımı ile disk veya disketten bir dosya editöre yüklenir.
+
+=== Dosya Kaydetme
+Dosya Kaydetme
+
+Bu işlem yardımı ile üzerinde çalışılan dosya disk veya diskete kaydedilir.
+
+İşlem dosya menüsüne girmeden ALT+F8 tuşlarına birlikte basılarak ta yapılabilir.
+
+=== Başka İsimle Kaydet
+Başka İsimle Kaydet
+
+Bu işlem yardımı ile üzerinde çalışılan dosya disk veya diskete ismi değiştirilerek kaydedilir.
+
+=== Dosya Birleştirme
+Dosya Birleştirme
+
+Bu işlem yardımı ile çalışılan dosya başka bir dosya ile birleştirilir. Birleştirme işlemi imlecin bulunduğu yerden itibaren yapılacaktır.
+
+=== Editör Çıkışı
+Editör Çıkışı
+
+Bu işlem yardımı ile editörden çıkıp, Ana Ekrana geri dönebilirsiniz.
+
+=== Edit Menüsü
+Edit Menüsü
+
+Edit menüsü yardımı ile aşağıdaki işlemler yapılır.
+
+	İptal et
+
+	Kes
+
+	Kopyala
+
+	Yapıştır
+
+	Diske kaydet
+
+	Büyük harf
+
+	Küçük harf
+
+	Tek paragraf yap
+
+	Paragraf sıralama
+
+=== İptal et
+İptal et
+
+Bu işlem yardımı ile silme ve metin değiştirme işlemleri iptal edilir.
+
+İşlem klavyeden CTRL+Z veya ALT+Backspace tuşlarına birlikte basılarak ta yapılabilir.
+
+=== Kes
+Kes
+
+Bu işlem yardımı ile metnin boyalı olan bölümü dosyadan silinip, panoya (clipboard'a) konur.
+
+İşlem klavyeden CTRL+X veya SHIFT+Del tuşlarına birlikte basılarak ta yapılabilir.
+
+=== Kopyala
+Kopyala
+
+Bu işlem yardımı ile metnin boyalı olan bölümü panoya (clipboard'a) konur.
+
+İşlem klavyeden CTRL+C veya SHIFT+Ins tuşlarına birlikte basılarak ta yapılabilir.
+
+=== Yapıştır
+Yapıştır
+
+Bu işlem yardımı ile panoda bulunan metin imlecin bulunduğu yerden itibaren çalışma metni ile birleştirilir.
+
+İşlem klavyeden CTRL+V veya CTRL+Del tuşlarına birlikte basılarak ta yapılabilir.
+
+=== Diske kaydet
+Diske Kaydet
+
+Bu işlem yardımı ile metnin boyalı olan bölümü disk veya diskete kaydedilir.
+
+=== Büyük harf
+Büyük harf
+
+Bu işlem yardımı ile boyalı bir bölümü var ise boyalı bölüm, aksi takdirde imlecin altında bulunan karakter büyük harfe dönüştürülür.
+
+İşlem klavyeden CTRL+Q tuşlarına birlikte basılarak ta yapılabilir.
+
+=== Küçük harf
+Küçük harf
+
+Bu işlem yardımı ile boyalı bir bölümü var ise boyalı bölüm, aksi takdirde imlecin altında bulunan karakter küçük harfe dönüştürülür.
+
+İşlem klavyeden CTRL+W tuşlarına birlikte basılarak ta yapılabilir.
+
+=== Tek paragraf yap
+Tek paragraf yap
+
+Bazı programlar (örneğin: Word, Write) panoya (clipboard'a) metni çalışma ekranlarında görüldüğü şekilde kopyalarlar. Bu durumda tek bir paragraf halinde olan metin panoda birden fazla paragraf şeklinde durur.
+
+Bu işlem yardımı ile metin içindeki paragraflar ilk gelecek boş paragrafa kadar birleştirilerek tek paragraf haline dönüştürülür.
+
+İşlem metin içinde boyalı bir bölüm olması durumunda sadece boyanan paragraflara, aksi takdirde metnin tamamına uygulanır.
+
+=== Paragraf sıralama
+Paragraf sıralama
+
+Bu işlem yardımı ile metin içindeki paragraflar Türk alfabesine göre sıralanır. Bir paragraf içinde birden fazla sıralama alanı bulunabilir. Bu alanlar başta TAB karakteri olmak üzere değişik karakterler ile birbirlerinden ayrılabilir.
+
+İşlem metin içinde boyalı bir bölüm olması durumunda sadece boyanan paragraflara, aksi takdirde metnin tamamına uygulanır.
+
+=== Bul ve Deşiştir Menüsü
+Bul ve Deşiştir Menüsü
+
+Bul ve Değiştir menüsü yardımı ile aşağıdaki işlemler yapılır.
+
+	Al ve Bul
+
+	Bul
+
+	Değiştir
+
+=== Al ve bul
+Al ve bul
+
+Bu işlem yardımı ile imlecin altında bulunduğu sözcük bul işlemine ait pancereye kopyalanır ve bul işlemi devreye girer.
+
+=== Bul
+Bul
+
+Bu işlem yardımı ile işlem penceresine ait "Bul" bölümünde verilen sözcük metnin içinde aranır. Aranan sözcük bulunamaz ise program sizi uyaracaktır.
+
+=== Değiştir
+Değiştir
+
+Bu işlem yardımı ile işlem penceresine ait "Bul" bölümünde verilen sözcük metnin içinde aranır ve "Değiştir" bölümünde verilen sözcük ile değiştirilir.
+
+İşlem kontrollü yapılabildiği gibi otomatik olarak metnin tamamı için de yapılabilir.
+
+=== Metin Menüsü
+Metin Menüsü
+
+Metin menüsü yardımı ile aşağıdaki işlemler yapılır.
+
+	Denetle
+
+	Sözlük kontrol
+
+	Denetim Opsiyonlar
+
+	Kullanıcı sözlük
+
+	Kontrol sözlük
+
+	Leb demeden (Türkçe)
+
+	Leb demeden (İngilizce)
+
+	Eş Anlamlı kelimeler
+
+	Türkçe -> İngilizce
+
+	İngilizce -> Türkçe
+
+	Metin İstatistik
+
+=== Denetle
+Denetle
+
+Bu işlem programın en önemli işlemlerinden biri olup, klavyeden F5 tuşu ile de başlatılabilir. İşlem başladıktan sonra program metin içinde bulunan sözcükleri teker teker kontrol etmeye başlar. Bilinmeyen veya hatalı bir sözcük bulunması durumunda kontrol işlemi duracak ve karşınıza denetim işlemi penceresi gelecektir. Bu pencereden vereceğiniz komutlar yardımı ile denetleme işlemini durdurabilir, devam ettirebilir, hatalı sözcüğü uygun öneri ile değiştirebilir veya sözcüğü kullanıcı sözlüğüne ilave edebilirsiniz.
+
+İşlem esnasında her hangi bir noktalama hatası bulunması durumunda da program sizi uyaracaktır.
+
+İşlem esnasında klavyeden ESC tuşuna basmanız durumunda işlem duracak, aksi durumda metnin sonuna kadar işlem devam edecektir.
+
+=== Sözlük kontrol
+Sözlük kontrol
+
+Bu işlem yardımı ile kontrol sözlüğünde bulunan sözcükler metin içinde aranır. İşlem klavyeden SHIFT+F5 tuşlarına birlikte basılarak ta başlatılabilir. İşlem başladıktan sonra program metin içinde bulunan sözcükleri teker teker kontrol etmeye başlar. Kontrol sözlüğü içinde bulunan bir sözcük metin içinde bulunur ise işlem duracaktır.
+
+İşlem esnasında klavyeden ESC tuşuna basmanız durumunda işlem duracak, aksi durumda metnin sonuna kadar işlem devam edecektir.
+
+=== Denetim Opsiyonlar
+Denetim Opsiyonlar
+
+Bu işlem yardımı ile Türkçe denetleme işlemine ait kurallar belirlenir.
+
+=== Kullanıcı sözlük
+Kullanıcı sözlük
+
+Türkçe denetleme işlemi bir ana sözlük ve bir de kullanıcı sözlük yardımı ile yapılır.
+
+Bu işlem yardımı ile yeni bir kullanıcı sözlük yaratılabilir, bulunan sözlükler içinde değişiklikler yapılabilir ve denetim işleminde kullanılacak sözlük seçilir.
+
+=== Kontrol sözlük
+Kontrol sözlük
+
+Sözlük kontrol işlemi kontrol sözlüğü yardımı ile yapılır.
+
+Bu işlem yardımı ile yeni bir kontrol sözlüğü yaratılabilir, bulunan sözlükler içinde değişiklikler yapılabilir ve kontrol işleminde kullanılacak sözlük seçilir.
+
+=== Leb demeden (Türkçe)
+Leb demeden (Türkçe)
+
+İlk iki harfini yazdığınız bir Türkçe sözcüğün devamını bu işlem yardımı getirebilirsiniz. Yani "Leb" yazdığınızda program sizin "Leblebi" yazmak istediğinizi bilecektir. İşlem klavyeden F6 tuşuna basılarak ta başlatılabilir.
+
+İşleme girdiğinizde imlecin üzerinde bulunan sözcük parçası ile başlayan sözcükler işlem penceresinde listelenecektir. Değiştir butonuna basmanız durumunda, listeden seçilen sözcük imlecin üzerinde bulunduğu sözcük ile değiştirilir.
+
+=== Leb demeden (İngilizce)
+Leb demeden (İngilizce)
+
+İlk iki harfini yazdığınız bir İngilizce sözcüğün devamını bu işlem yardımı getirebilirsiniz. İşlem klavyeden SHIFT+F6 tuşlarına birlikte basılarak ta başlatılabilir.
+
+İşleme girdiğinizde imlecin üzerinde bulunan sözcük parçası ile başlayan sözcükler işlem penceresinde listelenecektir. Değiştir butonuna basmanız durumunda, listeden seçilen sözcük imlecin üzerinde bulunduğu sözcük ile değiştirilir.
+
+=== Metin İstatistik
+Metin İstatistik)
+
+Bu işlem yardımı ile çalışma metninizin kaç ekran sayfası tuttuğunu, toplam paragraf, toplam satır, toplam kelime, toplam harf miktarını ve dosyanızın disk veya diskette ne kadar yer tutacağını öğrenebilirsiniz.
+
+İşlem klavyeden F9 tuşuna basılarak ta başlatılabilir.
+
+=== Opsiyonlar Menüsü
+Opsiyonlar Menüsü
+
+Opsiyonlar menüsü yardımı ile aşağıdaki işlemler yapılır.
+
+	Karakter Listesi
+
+	Klavye Seçimi
+
+	Genel tanımlar
+
+=== Karakter Listesi
+Karakter Listesi
+
+Bu işlem yardımı ile ASCII karakter listesi ekrana gelecektir.
+
+=== Genel tanımlar
+Genel Tanımlar
+
+Bu işlem yardımı ile paragraf sonu işaretinin kullanımı, metnin sağdan hizalanması, metnin hecelenmesi belirlenir ve metnin fontu seçilir.
+
+=== Yardım Menüsü
+Yardım Menüsü
+
+Yardım menüsü yardımı ile aşağıdaki işlemler yapılır.
+
+	İçerik
+
+	MoonStar
+
+=== İçerik
+İçerik
+
+Bu işlem yardımı ile program yardımına ait içerik ekrana gelir.
+
+=== MoonStar
+MoonStar
+
+Bu işlem yardımı ile programın seri numarası, kullanıcı ismi, lisans uyarısı ve MoonStar Bilgisayar Müşavirlik ve Yazılım A.Ş.'ye ait telefon ve fax numaraları ekrana gelir.

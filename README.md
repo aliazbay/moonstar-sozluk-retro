@@ -28,7 +28,11 @@ macOS'ta ve Windows'ta denendi. iPad ve Android tablet sonraki sürümde.
 
 Dosyalar bu sayfadaki **Releases** bölümünde. Program Apple'a ve Microsoft'a ücretle onaylatılmadığı için iki sistem de ilk açılışta uyarır.
 
-- **macOS (12 ve sonrası):** `.dmg` dosyasını aç, MoonStar Retro'yu Uygulamalar klasörüne sürükle. İlk açılışta uyarı çıkarsa Sistem Ayarları > Gizlilik ve Güvenlik bölümünden "Yine de Aç"a bas.
+- **macOS (12 ve sonrası):** `.dmg` dosyasını aç, MoonStar Retro'yu Uygulamalar klasörüne sürükle. İlk açılışta uyarı çıkarsa Sistem Ayarları > Gizlilik ve Güvenlik bölümünden "Yine de Aç"a bas. Bu seçenek görünmüyorsa (bazı macOS sürümlerinde kalkıyor) Terminal'i açıp şunu yapıştır:
+  ```bash
+  xattr -cr "/Applications/MoonStar Retro.app"
+  ```
+  sonra uygulamayı tekrar aç.
 - **Windows (10 ve sonrası, 64 bit):** `.zip` dosyasını bir klasöre çıkar, içindeki `MoonStar Retro.exe`yi çalıştır. İlk açılışta uyarı çıkarsa "Ek bilgi", sonra "Yine de çalıştır"a bas.
 
 ## Derleme

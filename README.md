@@ -49,7 +49,7 @@ macOS'ta ve Windows'ta denendi. iPad ve Android tablet sonraki sürümde.
 
 ## Kurulum
 
-- **[Mac için indir](https://github.com/aliazbay/moonstar-sozluk-retro/releases/download/v1.0.0/MoonStar-Retro-1.0.0-macOS.dmg)** (macOS 12 ve sonrası)
+- **[Mac için indir](https://github.com/aliazbay/moonstar-sozluk-retro/releases/download/v1.0.1/MoonStar-Retro-1.0.1-macOS.dmg)** (macOS 12 ve sonrası)
 - **[Windows için indir](https://github.com/aliazbay/moonstar-sozluk-retro/releases/download/v1.0.1/MoonStar-Retro-1.0.1-Windows.zip)** (Windows 10 ve sonrası, 64 bit)
 
 Program Apple'a ve Microsoft'a ücretle onaylatılmadığı için iki sistem de ilk açılışta uyarır.

@@ -49,14 +49,17 @@ macOS'ta ve Windows'ta denendi. iPad ve Android tablet sonraki sürümde.
 
 ## Kurulum
 
-Dosyalar bu sayfadaki **Releases** bölümünde. Program Apple'a ve Microsoft'a ücretle onaylatılmadığı için iki sistem de ilk açılışta uyarır.
+- **[Mac için indir](https://github.com/aliazbay/moonstar-sozluk-retro/releases/download/v1.0.0/MoonStar-Retro-1.0.0-macOS.dmg)** (macOS 12 ve sonrası)
+- **[Windows için indir](https://github.com/aliazbay/moonstar-sozluk-retro/releases/download/v1.0.1/MoonStar-Retro-1.0.1-Windows.zip)** (Windows 10 ve sonrası, 64 bit)
 
-- **macOS (12 ve sonrası):** `.dmg` dosyasını aç, MoonStar Retro'yu Uygulamalar klasörüne sürükle. İlk açılışta uyarı çıkarsa Sistem Ayarları > Gizlilik ve Güvenlik bölümünden "Yine de Aç"a bas. Bu seçenek görünmüyorsa (bazı macOS sürümlerinde kalkıyor) Terminal'i açıp şunu yapıştır:
+Program Apple'a ve Microsoft'a ücretle onaylatılmadığı için iki sistem de ilk açılışta uyarır.
+
+- **macOS:** `.dmg` dosyasını aç, MoonStar Retro'yu Uygulamalar klasörüne sürükle. İlk açılışta uyarı çıkarsa Sistem Ayarları > Gizlilik ve Güvenlik bölümünden "Yine de Aç"a bas. Bu seçenek görünmüyorsa (bazı macOS sürümlerinde kalkıyor) Terminal'i açıp şunu yapıştır:
   ```bash
   xattr -cr "/Applications/MoonStar Retro.app"
   ```
   sonra uygulamayı tekrar aç.
-- **Windows (10 ve sonrası, 64 bit):** `.zip` dosyasını bir klasöre çıkar, içindeki `MoonStar Retro.exe`yi çalıştır. İlk açılışta uyarı çıkarsa "Ek bilgi", sonra "Yine de çalıştır"a bas.
+- **Windows:** `.zip` dosyasını bir klasöre çıkar, içindeki `MoonStar Retro.exe`yi çalıştır. İlk açılışta uyarı çıkarsa "Ek bilgi", sonra "Yine de çalıştır"a bas.
 
 ## Derleme
 

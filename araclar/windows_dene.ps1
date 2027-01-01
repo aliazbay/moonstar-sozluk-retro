@@ -117,6 +117,11 @@ function Acilsin([string]$baslik) {
   return
 }
 function Kapansin([string]$baslik) { Kadar "'$baslik' kapandı" { (Bul $baslik) -eq [IntPtr]::Zero } }
+# Kapanırken çökmek de hatadır: pencereler yok olur ama çıkış kodu 0 olmaz.
+function Bitsin {
+  Kadar "program kapandı" { $script:surec.HasExited }
+  if ($script:surec.ExitCode -ne 0) { throw "Program $($script:surec.ExitCode) koduyla kapandı" }
+}
 function Icerik([string]$baslik) {
   $r = New-Object Win+Rect
   [Win]::GetClientRect((Bul $baslik), [ref]$r) | Out-Null
@@ -250,8 +255,7 @@ Write-Host "tamam: ikinci program açılmadı"
 Kapat $EDITOR
 Kapansin $EDITOR
 Kapat $ANA
-Kadar "program kapandı" { $script:surec.HasExited }
-if ($script:surec.ExitCode -ne 0) { throw "Program $($script:surec.ExitCode) koduyla kapandı" }
+Bitsin
 
 # Sonraki açılış: düğme yok.
 Baslat
@@ -259,7 +263,7 @@ Acilsin $ANA
 Kadar "sonraki açılışta orijinal boy" { (Icerik $ANA) -eq "700x494" }
 Resim "sonraki-acilis"
 Kapat $ANA
-Kadar "program yine kapandı" { $script:surec.HasExited }
+Bitsin
 
 # Ekran ölçeği program açıkken de kapalıyken de değişebilir. Resimler hep tam
 # katla büyür; o katta ekrana sığmayan pencere bir alt kata iner.
@@ -270,7 +274,7 @@ foreach ($o in @(@(1, 120, "700x494"), @(2, 144, "1050x741"), @(3, 168, "1050x74
   Kadar "açıkken $($o[1]) dpi: ana pencere $($o[2])" { [Win]::GetDpiForWindow((Bul $ANA)) -eq $o[1] -and (Icerik $ANA) -eq $o[2] }
 }
 Kapat $ANA
-Kadar "program kapandı" { $script:surec.HasExited }
+Bitsin
 foreach ($o in @(@(1, 120, "700x494", 1), @(2, 144, "1050x741", 1.5))) {
   if (-not [Win]::Olcek($o[0])) { throw "Ekran ölçeği değiştirilemedi" }
   Start-Sleep -Seconds 2
@@ -287,7 +291,7 @@ foreach ($o in @(@(1, 120, "700x494", 1), @(2, 144, "1050x741", 1.5))) {
   Acilsin "İngilizce Türkçe Sözlük"
   Resim "olcek-$($o[1])-sozluk"
   Kapat $ANA
-  Kadar "program kapandı" { $script:surec.HasExited }
+  Bitsin
 }
 [Win]::Olcek(0) | Out-Null
 Write-Host "Hepsi tamam."
